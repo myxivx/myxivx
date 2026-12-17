@@ -21,11 +21,10 @@
 
 | Project | Description |
 | :--- | :--- |
-| ChoiceMate | AI 기반 일상 선택 추천 서비스 |
-| AI Course Recommendation | AI 기반 개인맞춤형 강의 추천 시스템 |
-| MoneyLog | 개인 수입 및 지출 관리 웹 애플리케이션 |
-| Network Chat | 네트워크 기반 채팅 및 파일 전송 프로그램 |
-| Student Council Website | 학과 학생회 소개 웹사이트 |
+| [ChoiceMate](https://github.com/myxivx/ChoiceMate) | AI 기반 일상 선택 추천 웹 서비스 |
+| [MoneyLog](https://github.com/myxivx/MoneyLog) | 개인 수입 및 지출 관리 웹 애플리케이션 |
+
+[MoneyLog Live Demo](https://myxivx.github.io/MoneyLog/)
 
 ## 🎯 Interests
 
